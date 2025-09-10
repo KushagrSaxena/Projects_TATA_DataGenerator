@@ -1,0 +1,281 @@
+{
+    "R Phase Potential Missing":{
+        "Category":{"Occurence":["1"], "Restoration":["2"]}
+    },
+    "Y Phase Potential Missing":{
+        "Category":{"Occurence":["3"], "Restoration":["4"]}
+    },
+    "B Phase Potential Missing":{
+        "Category":{"Occurence":["5"], "Restoration":["6"]}
+    },
+    "Over Voltage":{
+        "Category":{"Occurence":["7"], "Restoration":["8"]}
+    },
+    "Low Voltage":{
+        "Category":{"Occurence":["9"], "Restoration":["10"]}
+    },
+    "Voltage Unbalance":{
+        "Category":{"Occurence":["11"], "Restoration":["12"]}
+    },
+    "Phase Sequence Reverse":{
+        "Category":{"Occurence":["13"], "Restoration":["14"]}
+    },
+    "R Phase CT Reverse":{
+        "Category":{"Occurence":["15"], "Restoration":["16"]}
+    },
+    "Y Phase CT Reverse":{
+        "Category":{"Occurence":["17"], "Restoration":["18"]}
+    },
+    "B Phase CT Reverse":{
+        "Category":{"Occurence":["19"], "Restoration":["20"]}
+    },
+    "R Phase CT Open":{
+        "Category":{"Occurence":["21"], "Restoration":["22"]}
+    },
+    "Y Phase CT Open":{
+        "Category":{"Occurence":["23"], "Restoration":["24"]}
+    },
+    "B Phase CT Open":{
+        "Category":{"Occurence":["25"], "Restoration":["26"]}
+    },
+    "Current Unbalance":{
+        "Category":{"Occurence":["27"], "Restoration":["28"]}
+    },
+    "Over Current":{
+        "Category":{"Occurence":["29"], "Restoration":["30"]}
+    },
+    "Earth Leakage":{
+        "Category":{"Occurence":["31"], "Restoration":["32"]}
+    },
+    "Power Failure":{
+        "Category":{"Occurence":["33"], "Restoration":["34"]}
+    },
+    "Single Action Schedule For Schedule Push":{
+        "Category":{"Occurence":["35"]}
+    },
+    "Real Time Clock Change":{
+        "Category":{"Occurence":["36"]}
+    },
+    "Demand Integration Period Change":{
+        "Category":{"Occurence":["37"]}
+    },
+    "Profile Captured Period":{
+        "Category":{"Occurence":["38"]}
+    },
+    "Single-Action Schedule For Billing Dates":{
+        "Category":{"Occurence":["39"]}
+    },
+    "Activity Calendar For Times Zones":{
+        "Category":{"Occurence":["40"]}
+    },
+    "New Firmware (Image) Activated":{
+        "Category":{"Occurence":["41"]}
+    },
+    "Load Limit Kw Set":{
+        "Category":{"Occurence":["42"]}
+    },
+    "Connect":{
+        "Category":{"Occurence":["43"]}
+    },
+    "Disconnect":{
+        "Category":{"Occurence":["44"]}
+    },
+    "Current Association Mr (LLS Secret Change)":{
+        "Category":{"Occurence":["45"]}
+    },
+    "Current Association Us (HLS Key Change)":{
+        "Category":{"Occurence":["46"]}
+    },
+    "Current Association Fw (HLS Key Change)":{
+        "Category":{"Occurence":["47"]}
+    },
+    "Global Key Change (Encryption And Authentication)":{
+        "Category":{"Occurence":["48"]}
+    },
+    "Event Status Word Filter":{
+        "Category":{"Occurence":["49"]}
+    },
+    "Demand Reset":{
+        "Category":{"Occurence":["50"]}
+    },
+    "Metering Mode Change":{
+        "Category":{"Occurence":["51"]}
+    },
+    "Image Activation Single Action Schedule":{
+        "Category":{"Occurence":["52"]}
+    },
+    "Metering Mode Forward":{
+        "Category":{"Occurence":["53"]}
+    },
+    "Metering Mode Import/Export":{
+        "Category":{"Occurence":["54"]}
+    },
+    "Magnetic Tamper":{
+        "Category":{"Occurence":["55"], "Restoration":["56"]}
+    },
+    "Neutral Disturbance":{
+        "Category":{"Occurence":["57"], "Restoration":["58"]}
+    },
+    "Low PF":{
+        "Category":{"Occurence":["59"], "Restoration":["60"]}
+    },
+    "Single Wire":{
+        "Category":{"Occurence":["61"], "Restoration":["62"]}
+    },
+    "NIC Removal":{
+        "Category":{"Occurence":["63"], "Restoration":["64"]}
+    },
+    "Payment Mode Postpaid":{
+        "Category":{"Occurence":["65"]}
+    },
+    "Payment Mode Prepaid":{
+        "Category":{"Occurence":["66"]}
+    },
+    "Over Load":{
+        "Category":{"Occurence":["67"], "Restoration":["68"]}
+    },
+    "Meter Cover Open":{
+        "Category":{"Occurence":["69"]}
+    },
+    "High Neutral Current":{
+        "Category":{"Occurence":["70"], "Restoration":["71"]}
+    }, 
+    "Current Mismatch":{
+        "Category":{"Occurence":["72"], "Restoration":["73"]}
+    },
+    "Temperature Rise Threshold Configuration":{
+        "Category":{"Occurence":["74"]}
+    },    
+    "Over Load Event Persistence Time Configuration":{
+        "Category":{"Occurence":["75"]}
+    },
+    "Current Reversal Threshold Configuration":{
+        "Category":{"Occurence":["76"]}
+    },
+    "CT Open Threshold Configuration":{
+        "Category":{"Occurence":["77"]}
+    },
+    "Current Unbalance Threshold Configuration":{
+        "Category":{"Occurence":["78"]}
+    },
+    "CT Bypass Threshold Configuration":{
+        "Category":{"Occurence":["79"]}
+    },
+    "Over Current Event Threshold Configuration":{
+        "Category":{"Occurence":["80"]}
+    },
+    "Current Mis-Match Threshold Configuration Configuration":{
+        "Category":{"Occurence":["81"]}
+    },
+    "Over Current Event Persistence Time Configuration":{
+        "Category":{"Occurence":["82"]}
+    },
+    "Voltage Unbalance Threshold Configuration":{
+        "Category":{"Occurence":["83"]}
+    },
+    "Over Voltage Event Threshold Configuration":{
+        "Category":{"Occurence":["84"]}
+    },
+    "Low Voltage Event Threshold Configuration":{
+        "Category":{"Occurence":["85"]}
+    },
+    "Missing Potential Threshold Configuration":{
+        "Category":{"Occurence":["86"]}
+    },
+    "Over Voltage Event Persistence Time Configuration":{
+        "Category":{"Occurence":["87"]}
+    },
+    "Low Voltage Event Persistence Time Configuration":{
+        "Category":{"Occurence":["88"]}
+    },
+    "Very Low Pf Threshold Configuration":{
+        "Category":{"Occurence":["89"]}
+    },
+    "High Neutral Current Threshold Configuration":{
+        "Category":{"Occurence":["90"]}
+    },
+    "Power On-Off Persistence Time Configuration":{
+        "Category":{"Occurence":["91"]}
+    },
+    "Magnetic Influence Persistence Time Configuration":{
+        "Category":{"Occurence":["92"]}
+    },
+    "Over Load Persistence Time Configuration":{
+        "Category":{"Occurence":["93"]}
+    },
+    "Current Reversal Persistence Time Configuration":{
+        "Category":{"Occurence":["94"]}
+    },
+    "CT Open Persistence Time Configuration":{
+        "Category":{"Occurence":["95"]}
+    },
+    "Current Unbalance Persistence Time Configuration":{
+        "Category":{"Occurence":["96"]}
+    },
+    "CT Bypass Persistence Time Configuration":{
+        "Category":{"Occurence":["97"]}
+    },
+    "Over Current Persistence Time Configuration":{
+        "Category":{"Occurence":["98"]}
+    },
+    "Current Mis-Match Event Persistence Time Configuration":{
+        "Category":{"Occurence":["99"]}
+    },
+    "Voltage Unbalance Persistence Time Configuration":{
+        "Category":{"Occurence":["100"]}
+    },
+    "Over Voltage Persistence Time Configuration":{
+        "Category":{"Occurence":["101"]}
+    },
+    "Low Voltage Persistence Time Configuration":{
+        "Category":{"Occurence":["102"]}
+    },
+    "Missing Potential Persistence Time Configuration":{
+        "Category":{"Occurence":["103"]}
+    },
+    "Very Low Pf Persistence Time Configuration":{
+        "Category":{"Occurence":["104"]}
+    },
+    "Neutral Disturbance Persistence Time Configuration":{
+        "Category":{"Occurence":["105"]}
+    },
+    "Display Parameters Auto Scroll":{
+        "Category":{"Occurence":["106"]}
+    },
+    "Display Parameters Push Button":{
+        "Category":{"Occurence":["107"]}
+    },
+    "Display Parameters Hr Mode":{
+        "Category":{"Occurence":["108"]}
+    },
+    "Load Profile Capture Objects":{
+        "Category":{"Occurence":["109"]}
+    },
+    "Event Enable/Disable Configuration":{
+        "Category":{"Occurence":["110"]}
+    },
+    "Load Control Parameters":{
+        "Category":{"Occurence":["111"]}
+    },
+    "Single Action Schedule For Daily (Midnight) Data Push":{
+        "Category":{"Occurence":["112"]}
+    }, 
+    "Single Action Schedule For Billing Data Push":{
+        "Category":{"Occurence":["113"]}
+    },
+    "ESD / Jammer":{
+        "Category":{"Occurence":["114"], "Restoration":["115"]}
+    },
+    "Temperature Rise":{
+        "Category":{"Occurence":["116"], "Restoration":["117"]}
+    },
+    "Invalid Phase Association":{
+        "Category":{"Occurence":["118"], "Restoration":["119"]}
+    },
+    "Current bypass":{
+        "Category":{"Occurence":["120"], "Restoration":["121"]}
+    },
+    "Invalid Voltage":{
+        "Category":{"Occurence":["122"], "Restoration":["123"]}
+    }
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Meter Data Generator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <div class="header">
+    <h1>Meter Data Generator</h1>
+  </div>
+
+  <div class="container">
+
+    <div class="row-group">
+      <div class="form-group">
+        <label for="meter_numbers">Meter Numbers (comma separated):</label>
+        <input type="text" id="meter_numbers" placeholder="e.g. 1001,1002,1003" />
+      </div>
+
+      <div class="form-group">
+        <label for="param_type">Parameter Type:</label>
+        <select id="param_type">
+          <option value="">--Select Parameter Type--</option>
+          {% for pt in param_types %}
+          <option value="{{ pt }}">{{ pt }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="uom_category">UOM Category:</label>
+        <select id="uom_category">
+          <option value="">--Select UOM Category--</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="event_options" class="row-group" style="display: none; margin-top: 20px;">
+      <div class="form-group" style="flex: 1; margin-right: 10px;">
+        <label>Event Name:</label>
+        <select id="event_name">
+          <option value="">--Select Event Name--</option>
+        </select>
+      </div>
+
+      <div class="form-group" style="flex: 1; margin-left: 10px;">
+        <label>Event Categories:</label>
+        <select id="event_category" multiple></select>
+      </div>
+
+      <div class="form-group" style="flex-basis: 100%; margin-top: 10px;">
+        <button id="add_event_category_btn" type="button">Add Event</button>
+      </div>
+
+      <div class="form-group" style="flex-basis: 100%;">
+        <label>Selected Events & Categories:</label>
+        <div id="selected_events" class="selected-box"></div>
+      </div>
+    </div>
+
+    <div id="param_section" class="param-flex-group">
+      <div class="left-panel">
+        <label for="param_dropdown_btn">Parameters:</label>
+        <div class="dropdown-wrapper">
+          <button id="param_dropdown_btn" class="dropbtn">Select Parameters</button>
+          <div id="param_dropdown_menu" class="dropdown-content">
+            <input type="text" id="searchBox" placeholder="Search parameters..." />
+            <div id="param_checkbox_list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <label>Selected Parameters:</label>
+        <div id="selected_params" class="selected-box"></div>
+      </div>
+    </div>
+
+    <div id="date_range_container" class="datetime-row">
+            <div class="datetime-group" id="start_datetime_group">
+        <label for="start_datetime">Start Date & Time:</label>
+        <input type="datetime-local" id="start_datetime" />
+      </div>
+      <div class="datetime-group" id="end_datetime_group">
+        <label for="end_datetime">End Date & Time:</label>
+        <input type="datetime-local" id="end_datetime" />
+      </div>
+
+            <div class="datetime-group" id="start_month_group" style="display: none;">
+        <label for="start_month_input">Start Month:</label>
+        <input type="month" id="start_month_input" />
+      </div>
+      <div class="datetime-group" id="end_month_group" style="display: none;">
+        <label for="end_month_input">End Month:</label>
+        <input type="month" id="end_month_input" />
+      </div>
+
+      <div id="interval_container" class="interval-container">
+        <div id="interval_default">
+          <span id="dip_label">DIP:</span>
+          <input type="range" id="dip_input" min="1" max="1440" step="1" value="15">
+          <span id="dip_value">15</span> minutes
+        </div>
+        
+        <div id="interval_register" style="display: none;">
+          DIP:
+          <label><input type="radio" name="interval" value="1440" checked /> Daily</label>
+          <label><input type="radio" name="interval" value="monthly" id="interval_monthly_radio" /> Monthly</label>
+          <div id="monthly_options" style="display: none; margin-top: 10px;">
+            <label for="monthly_interval">Monthly Interval:</label>
+            <select id="monthly_interval">
+              <option value="1">1 month</option>
+              <option value="3">3 months</option>
+              <option value="4">4 months</option>
+              <option value="6">6 months</option>
+              <option value="12">12 months</option>
+            </select>
+          </div>
+        </div>
+        <div id="interval_instant" style="display: none;">
+          <label for="instant_frequency">Frequency (in minutes):</label>
+          <input type="number" id="instant_frequency" min="1" value="15" />
+        </div>
+      </div>
+    </div>
+
+    <button id="generate_btn" style="display: none;">Generate Data</button>
+  </div>
+
+  <script src="{{ url_for('static', filename='script2.js') }}"></script>
+</body>
+</html>
