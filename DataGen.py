@@ -5,16 +5,12 @@ from datetime import datetime, timedelta
 import json
 import os
 import re
+import sys   # <-- added for PyInstaller compatibility
 
-# Initialize Flask app
 app = Flask(__name__)
 
-# --- Global state for incremental values ---
-# This dictionary will persist the state of energy meters across multiple requests
 INCREMENTAL_STATE = {}
 
-# Load master data from JSON files
-# IMPORTANT: These files (parameter_master.json, event_master.json) are required for the app to run.
 PARAMS_JSON_PATH = os.path.join(os.path.dirname(__file__), 'parameter_master.json')
 with open(PARAMS_JSON_PATH, 'r') as f:
     PARAMS_DATA = json.load(f)
@@ -185,7 +181,6 @@ def generate_random_values_data(data):
                 key = f"{meter}_{pname}"
                 
                 if uom_cat == "energy":
-                    # Use the global state for incremental values
                     if key not in INCREMENTAL_STATE:
                         val = min_v
                     else:
@@ -194,7 +189,6 @@ def generate_random_values_data(data):
                     if val > max_v:
                         val = max_v
                     
-                    # Update the global state
                     INCREMENTAL_STATE[key] = round(val, 2)
                 else:
                     val = round(random.uniform(min_v, max_v), 2)
@@ -251,7 +245,6 @@ def generate_data():
         output = generate_random_values_data(data)
         type_tag = param_type.capitalize() if param_type in ["register", "interval", "instant"] else "Data"
 
-    # Prepare the response for download
     output.seek(0)
     timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
     filename = f"{type_tag}Profile_{timestamp}.txt"
@@ -264,5 +257,7 @@ def generate_data():
     return jsonify(response_data)
 
 if __name__ == '__main__':
+    # Fix for PyInstaller: set working directory to bundled resources
+    if getattr(sys, 'frozen', False):
+        os.chdir(sys._MEIPASS)
     app.run(debug=True, port=5001)
-
